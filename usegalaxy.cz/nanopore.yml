@@ -74,3 +74,5 @@ tools:
   owner: iuc
 - name: shasta
   owner: iuc
+- name: dorado
+  owner: galaxy-australia
