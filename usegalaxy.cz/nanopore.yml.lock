@@ -267,3 +267,9 @@ tools:
   - 60573349e9ae
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
+- name: dorado
+  owner: galaxy-australia
+  revisions:
+  - 34e128a6a6ed
+  tool_panel_section_id: nanopore
+  tool_panel_section_label: Nanopore
