@@ -69,12 +69,14 @@ tools:
   - 7f694df20f73
   - a00cceb45700
   - a2f232ff85ed
+  - b830e245c413
   - d164ab7942cc
   tool_panel_section_id: mapping
   tool_panel_section_label: Mapping
 - name: rgrnastar
   owner: iuc
   revisions:
+  - 090ac6a3da21
   - 53255f6eecfc
   - 55c9ac3aa8f4
   - 6e8618432bea
