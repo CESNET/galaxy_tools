@@ -13,12 +13,14 @@ tools:
   revisions:
   - 2735db4dd8d9
   - 748dfbdf2201
+  - 8305661da921
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_featurelinkerunlabeled
   owner: galaxyp
   revisions:
   - b46263c3ee99
+  - de1410955862
   - fbe41f0cc71e
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
@@ -33,6 +35,7 @@ tools:
   revisions:
   - 1a709ba66f2f
   - d0c5325cb998
+  - faf83775756c
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_featurefindermetabo
@@ -40,12 +43,14 @@ tools:
   revisions:
   - 2451315543f9
   - a49dde5a836e
+  - d922f83e273b
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_fileconverter
   owner: galaxyp
   revisions:
   - 2a93a25f0599
+  - 4cca31e1621d
   - 8b6336c903ef
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
@@ -61,6 +66,7 @@ tools:
   revisions:
   - 401f500aae50
   - 6b01678ec2fc
+  - 8379caf4c692
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_noisefiltergaussian
@@ -68,18 +74,21 @@ tools:
   revisions:
   - 464f7877215b
   - 47982606f542
+  - 7be6172fc530
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_noisefiltersgolay
   owner: galaxyp
   revisions:
   - 35468667de97
+  - 888ed1c5a8fb
   - cf86c9091cb3
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_filefilter
   owner: galaxyp
   revisions:
+  - 18f2d84c695f
   - 86a9dd43dd09
   - fe4e4587d265
   tool_panel_section_id: openms
@@ -88,6 +97,7 @@ tools:
   owner: galaxyp
   revisions:
   - 84bd73e60367
+  - aae767b72f7d
   - ddbae9eb797e
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
@@ -96,5 +106,6 @@ tools:
   revisions:
   - 4af67edd5aef
   - 5a45e6ac9aae
+  - 977b98e974f3
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS

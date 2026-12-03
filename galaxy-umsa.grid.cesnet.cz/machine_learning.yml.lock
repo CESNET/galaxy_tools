@@ -6,6 +6,7 @@ tools:
 - name: sklearn_train_test_split
   owner: bgruening
   revisions:
+  - 444a0c5da66b
   - 5314ae25fbe1
   - e3d00d324fb7
   - e8e5736b632d
@@ -14,6 +15,7 @@ tools:
 - name: sklearn_generalized_linear
   owner: bgruening
   revisions:
+  - 4c5081dab096
   - 57938c2f6ef5
   - 84dad16ed802
   - fd703ccdab66
@@ -24,6 +26,7 @@ tools:
   revisions:
   - 0a43c856e1d8
   - aa243478bb94
+  - ad90ba983391
   - fd51b7456c2a
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
@@ -33,6 +36,7 @@ tools:
   - 3dd539570a60
   - 8ef3ef591dc8
   - b6c2289292fa
+  - cbf36b5ec2c1
   tool_panel_section_id: machine_learning
   tool_panel_section_label: Machine Learning
 - name: plotly_regression_performance_plots
@@ -45,6 +49,7 @@ tools:
   owner: bgruening
   revisions:
   - 31fca3ff2a46
+  - 32c09deb3897
   - c78a5fc9e758
   - f55053c4a5ec
   tool_panel_section_id: machine_learning
