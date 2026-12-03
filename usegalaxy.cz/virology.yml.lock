@@ -82,6 +82,7 @@ tools:
   - 1f467ed22412
   - 55c855236438
   - 5b9314d73110
+  - 906ecc297977
   - a57b20e33cff
   - b805b7058e56
   - eccec0876e54
@@ -92,6 +93,7 @@ tools:
   revisions:
   - 1980b199b14a
   - 2b618ed582da
+  - 35853abaadbe
   - 571e71f18b4f
   - 945b31d82638
   - c0a0e79d7196
@@ -108,6 +110,7 @@ tools:
   - 699c62e400f0
   - 7e7e80991682
   - a09398bc953a
+  - c9f44c4d91b4
   - cd5d77d118f2
   - dda5772507b2
   - e78fe0649ed4
@@ -120,6 +123,7 @@ tools:
   - 0ceb9fb0f4ce
   - 1f89eeba299a
   - 3d9253661554
+  - 59d38c697809
   - 630e1f44a843
   - 640c0b8cc8bf
   - aa55042c6e5e

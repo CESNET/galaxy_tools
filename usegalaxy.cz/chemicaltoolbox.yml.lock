@@ -209,6 +209,7 @@ tools:
   owner: galaxyp
   revisions:
   - 10d8b43176a9
+  - 7d84ace161f9
   - e8ddd32f450b
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
@@ -570,6 +571,7 @@ tools:
   owner: galaxy-australia
   revisions:
   - 2891385d6ace
+  - 2a6c372f107b
   - 3f188450ca4f
   - 58854e2e6654
   - 7fbec959cf2b
