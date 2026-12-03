@@ -297,3 +297,9 @@ tools:
   - 8602ec4b31e5
   tool_panel_section_id: recetox
   tool_panel_section_label: RECETOX
+- name: skyline_alkane_qc
+  owner: recetox
+  revisions:
+  - 17c4fe63fd0a
+  tool_panel_section_id: recetox
+  tool_panel_section_label: RECETOX

@@ -29,3 +29,9 @@ tools:
   - f19a3307db9b
   tool_panel_section_id: w4m
   tool_panel_section_label: W4M
+- name: ipo
+  owner: lecorguille
+  revisions:
+  - a8fb31960ae3
+  tool_panel_section_id: w4m
+  tool_panel_section_label: W4M
