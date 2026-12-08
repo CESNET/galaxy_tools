@@ -371,6 +371,7 @@ tools:
 - name: trimmomatic
   owner: pjbriggs
   revisions:
+  - 1e48c8ed7790
   - 75a3b8da8e76
   - 835d5ebf270d
   - b9aaed85cbd1
