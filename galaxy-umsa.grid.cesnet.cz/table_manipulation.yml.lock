@@ -64,6 +64,7 @@ tools:
 - name: datamash_ops
   owner: iuc
   revisions:
+  - 01f9258ef238
   - aaafc0ac4dd2
   tool_panel_section_id: table_manipulation
   tool_panel_section_label: Table Manipulation

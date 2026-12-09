@@ -5,6 +5,7 @@ tools:
 - name: sirius_csifingerid
   owner: computational-metabolomics
   revisions:
+  - 61ef72f67ce1
   - 8dac4cef0a22
   tool_panel_section_id: sirius
   tool_panel_section_label: SIRIUS
