@@ -256,6 +256,7 @@ tools:
   owner: iuc
   revisions:
   - 05f9e54d7e81
+  - 095a01a4dd52
   - 2275d0688bca
   - 6c363db8c702
   - 8fe98f7094de
@@ -540,6 +541,7 @@ tools:
   owner: rnateam
   revisions:
   - 16209195224c
+  - 9237d8c0cf99
   tool_panel_section_id: rna_analysis
   tool_panel_section_label: RNA Analysis
 - name: nastiseq

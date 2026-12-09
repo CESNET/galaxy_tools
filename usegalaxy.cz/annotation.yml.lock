@@ -282,6 +282,7 @@ tools:
   owner: bgruening
   revisions:
   - 2fdc599f2814
+  - 70ce23f79431
   - aada0deea587
   - dc027fa56d55
   tool_panel_section_id: annotation
@@ -292,6 +293,7 @@ tools:
   - 0fc0f9cf035a
   - 28433faa6e42
   - 534814b64234
+  - 87d00b751048
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: fargene
@@ -814,6 +816,7 @@ tools:
   owner: iuc
   revisions:
   - 507d59b036c5
+  - 56c8992e77a9
   - 7075b7a5441b
   - 8621b220c13e
   tool_panel_section_id: annotation
@@ -918,6 +921,7 @@ tools:
 - name: helixer
   owner: genouest
   revisions:
+  - 5c98dee86b88
   - 7bc75dd0f782
   - a3586bccb95f
   - c2fc4ac35199
@@ -983,6 +987,7 @@ tools:
   revisions:
   - 146b508457e8
   - 6d5c8a6ceea0
+  - c07811cb662d
   - cfe8742b704e
   - eaa563bd535a
   - f2625d1efadd
@@ -1063,11 +1068,13 @@ tools:
   owner: iuc
   revisions:
   - 7f622ac47f04
+  - bb7decfb1987
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: vg_giraffe
   owner: iuc
   revisions:
   - 479e4a566537
+  - cf118bb73873
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation

@@ -5,6 +5,7 @@ tools:
 - name: medaka_variant
   owner: iuc
   revisions:
+  - 08b033151e5c
   - 0f5f4a208660
   - 16fc9856b20a
   - eb746fa6f514
@@ -40,6 +41,7 @@ tools:
 - name: medaka_consensus_pipeline
   owner: iuc
   revisions:
+  - 2d54f4700496
   - 79e9a869f40e
   - d9b6a4615626
   - fc8804320156
@@ -49,6 +51,7 @@ tools:
   owner: iuc
   revisions:
   - 18505fe2bdb1
+  - 5972da718355
   - db25ec99c3ea
   - fc1f197b33ec
   tool_panel_section_id: nanopore
@@ -270,6 +273,7 @@ tools:
 - name: dorado
   owner: galaxy-australia
   revisions:
+  - 2c8234061e43
   - 34e128a6a6ed
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore

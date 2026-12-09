@@ -399,11 +399,13 @@ tools:
   revisions:
   - 02b1fe7aed76
   - 769d815e4b0d
+  - 93af7fea5363
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: baredsc_2d
   owner: iuc
   revisions:
+  - 58916f637975
   - a90f8efe08b4
   - c29e7bb492bf
   tool_panel_section_id: single_cell
@@ -413,6 +415,7 @@ tools:
   revisions:
   - 5b7c81b35b89
   - c32347702e12
+  - e24be7144f91
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: baredsc_combine_2d
@@ -420,6 +423,7 @@ tools:
   revisions:
   - 02fc39c8610d
   - 239193b96d72
+  - d8e00c24523d
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: scanpy_parameter_iterator
