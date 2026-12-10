@@ -83,6 +83,7 @@ tools:
   - 558456ba633f
   - 56ff60ec416d
   - 6dee4abadccb
+  - d33dbd2121bc
   - eca2e2e20436
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -95,6 +96,7 @@ tools:
   - cd3703117381
   - d3f229458710
   - db58d5898fea
+  - fbcd61a6481d
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: drep_dereplicate
@@ -105,6 +107,7 @@ tools:
   - 76b57044069d
   - 8165eab19456
   - 81ada02ffe46
+  - 9bc211a24285
   - a0c4b280e67c
   - d730086e1432
   - ef7cd2e7bc05
@@ -118,6 +121,7 @@ tools:
   - 2c6f204ae1b9
   - 30d4702cdba6
   - 54aa421c2911
+  - 7f7689a53f0a
   - 965f73e77296
   - c2f471480624
   - cef09cb5eaff
@@ -608,6 +612,7 @@ tools:
   - 0270541aaf46
   - 27250f92a01a
   - 3cc4a60615c0
+  - 4929d69f5f0e
   - 80254e412cde
   - 924810daab61
   - c3e2a0805600
@@ -639,6 +644,7 @@ tools:
   - 25a5fa5f86a5
   - 2c8db4bf8834
   - 43e2eb60dd0b
+  - 79a829f201fe
   - 892a0629e2ed
   - c863d67ab77e
   - f93a61ef06cf
@@ -900,6 +906,7 @@ tools:
   revisions:
   - 147577841bb8
   - 396cce609c04
+  - bf9938a283fa
   - eae7ee167917
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -1626,6 +1633,7 @@ tools:
   revisions:
   - 01ac21118fbe
   - 37ab2cfedac4
+  - 8550c4b62403
   - 9053a39d7994
   - fae7f5912485
   tool_panel_section_id: metagenomic_analysis
@@ -1636,6 +1644,7 @@ tools:
   - 199b07074e1f
   - 28bc8c01b193
   - 53a019316350
+  - 5693893ea4e6
   - 7209f32a9e9d
   - 97b1540b4830
   - bef32ef81f43
@@ -1741,6 +1750,7 @@ tools:
 - name: mmuphin
   owner: iuc
   revisions:
+  - 8aaba7a16a0f
   - b8d8b2210ecc
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis

@@ -503,6 +503,7 @@ tools:
   - 50fa6150e340
   - 699a5e9146b3
   - 81f0cbca04a7
+  - fbbce5797b62
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: 2d_histogram_equalization
@@ -510,6 +511,7 @@ tools:
   revisions:
   - 70316d792fc9
   - 99e0ef91ea5e
+  - a0fcfa70972e
   - b1c2c210813c
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
@@ -530,6 +532,7 @@ tools:
   - 5791a7f65275
   - 5bc8cdc17fd0
   - 6a2b26c297a4
+  - a0e858fbc33e
   tool_panel_section_id: imaging
   tool_panel_section_label: Imaging
 - name: permutate_axis
@@ -621,6 +624,7 @@ tools:
   - 1b7e67168732
   - 59e9798010ce
   - d51310ab328a
+  - d6b86121783c
   - dba87c4b32d3
   - f264ae82f735
   tool_panel_section_id: imaging

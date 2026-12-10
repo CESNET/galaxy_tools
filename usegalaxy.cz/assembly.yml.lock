@@ -35,6 +35,7 @@ tools:
   - 2263989660f5
   - 3c8227556fdc
   - 48c13389050d
+  - 786b3881ba77
   - 80f03df2e2ce
   - 94b8c6013083
   - 9baa871cb1d1
@@ -470,6 +471,7 @@ tools:
   - 0346286a3b0a
   - 056f86469460
   - 0d0e8d0691c8
+  - 0fca204628d2
   - 67c0b6ecddc8
   - 7087d9a23185
   - 9c942221e135
@@ -606,6 +608,7 @@ tools:
   - 3ff17bad4006
   - 5bf688a3ee2c
   - '764845535798'
+  - 822bbdfb5d25
   - aaa0d6a8b808
   - bc3831dd65c1
   - be78f13134e2
@@ -742,6 +745,7 @@ tools:
   - 408ece2e4647
   - 8e422c873d02
   - 9491362ac1cd
+  - c77b2e6491a2
   - e33805ae8168
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly

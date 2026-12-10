@@ -186,12 +186,14 @@ tools:
   owner: iuc
   revisions:
   - 88b35d91a662
+  - dcfe99c1cbf0
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: lumpy_prep
   owner: iuc
   revisions:
   - 80adce82354c
+  - f0983f1c5edc
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: lofreq_filter
@@ -332,6 +334,7 @@ tools:
   owner: iuc
   revisions:
   - 974fc57878c7
+  - c5bf537aeb5d
   - ee62774bb5bd
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -340,12 +343,14 @@ tools:
   revisions:
   - 76d18b1e970b
   - af3b56605b60
+  - d1d4d76862f8
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: vg_convert
   owner: iuc
   revisions:
   - 0b527546d581
+  - 0f87dfaa0fc3
   - 7366704232b6
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -1026,6 +1031,7 @@ tools:
   - 07535de4fd97
   - 227838fa7fa6
   - 3a5a201f0bff
+  - 4b0ba8bc272a
   - 543f208417cb
   - 7572cb1cdd96
   - b43df0ce6c87

@@ -266,6 +266,7 @@ tools:
   - 53af7b5b1b56
   - 75a3b8da8e76
   - 835d5ebf270d
+  - 9770a4dcedcc
   - a60283899c6d
   - b9aaed85cbd1
   - d94aff5ee623
@@ -764,5 +765,6 @@ tools:
   owner: iuc
   revisions:
   - bbc3d29a94e5
+  - fc2e3e4254db
   tool_panel_section_id: fasta_fastq
   tool_panel_section_label: FASTA/FASTQ
