@@ -117,6 +117,7 @@ tools:
   - 771554c05a0b
   - 7bbc3fad1d3b
   - 835d5ebf270d
+  - 9770a4dcedcc
   - b9aaed85cbd1
   tool_panel_section_id: fasta_fastq_manipulation
   tool_panel_section_label: FASTA/FASTQ manipulation
