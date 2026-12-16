@@ -29,6 +29,7 @@ tools:
 - name: ngmlr
   owner: iuc
   revisions:
+  - 987d831a6c4f
   - bb51c75a0157
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore

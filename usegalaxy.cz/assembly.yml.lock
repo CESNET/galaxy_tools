@@ -294,6 +294,7 @@ tools:
   - cd256484eb1a
   - e27815e82dd4
   - e3c10e66ef8f
+  - e8d170cf2a46
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: quast
@@ -366,6 +367,7 @@ tools:
   revisions:
   - 11e5408fd238
   - 868053394d61
+  - fbe0be7dcfab
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: wtdbg
@@ -472,6 +474,7 @@ tools:
   - 056f86469460
   - 0d0e8d0691c8
   - 0fca204628d2
+  - 3564aad9edde
   - 67c0b6ecddc8
   - 7087d9a23185
   - 9c942221e135
@@ -743,6 +746,7 @@ tools:
   - 1c2ebb81a211
   - 36ce83a739f2
   - 408ece2e4647
+  - 61ac10a8d54b
   - 8e422c873d02
   - 9491362ac1cd
   - c77b2e6491a2

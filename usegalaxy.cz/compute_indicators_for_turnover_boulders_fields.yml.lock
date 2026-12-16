@@ -6,6 +6,7 @@ tools:
   owner: ecology
   revisions:
   - 1459d4276876
+  - 5840d4b72deb
   - 8dc082da41c1
   tool_panel_section_id: compute_indicators_for_turnover_boulders_fields
   tool_panel_section_label: Compute indicators for turnover boulders fields
@@ -13,6 +14,7 @@ tools:
   owner: ecology
   revisions:
   - bcbad4f83dec
+  - df4e48872686
   - e3d06be7861b
   tool_panel_section_id: compute_indicators_for_turnover_boulders_fields
   tool_panel_section_label: Compute indicators for turnover boulders fields

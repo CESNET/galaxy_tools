@@ -6,6 +6,7 @@ tools:
   owner: ecology
   revisions:
   - 5b31641e6d30
+  - 7e874eb6d820
   - 994b7e66ed1d
   tool_panel_section_id: biodiversity_data_exploration
   tool_panel_section_label: Biodiversity data exploration

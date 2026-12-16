@@ -6,11 +6,13 @@ tools:
   owner: iuc
   revisions:
   - 242462fc608b
+  - bda0c40f4e3b
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_make_otu_table
   owner: iuc
   revisions:
+  - 6fb8d859a908
   - e00b6983b175
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -18,23 +20,27 @@ tools:
   owner: iuc
   revisions:
   - be533bd1ad65
+  - c6cab984d775
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_pick_closed_reference_otus
   owner: iuc
   revisions:
   - 5307c6be95df
+  - bdca4b205a79
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_count_seqs
   owner: iuc
   revisions:
   - 448ee8099a65
+  - b7e5d421e5a6
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_extract_barcodes
   owner: iuc
   revisions:
+  - 84df3c0781af
   - e149f41155e1
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -42,41 +48,48 @@ tools:
   owner: iuc
   revisions:
   - 7c4f58fd8386
+  - 92c1e2bf61e3
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_make_otu_heatmap
   owner: iuc
   revisions:
   - 579f42fea99c
+  - 8e9ffc8f44bb
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_pick_rep_set
   owner: iuc
   revisions:
   - 7cba5f38ec6e
+  - 8e5ba557abc8
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_multiple_join_paired_ends
   owner: iuc
   revisions:
   - 57a2424d0893
+  - 948ae109f65c
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_align_seqs
   owner: iuc
   revisions:
+  - 7135ad77cc5a
   - e8bb88f051ec
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_alpha_rarefaction
   owner: iuc
   revisions:
+  - 0dfe998f4043
   - 9023dcdccf72
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_core_diversity
   owner: iuc
   revisions:
+  - 48ef23abde62
   - 57deb17cadbf
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -84,23 +97,27 @@ tools:
   owner: iuc
   revisions:
   - 1fa3942bec04
+  - b3a6ac4e58ab
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_split_libraries_fastq
   owner: iuc
   revisions:
   - c2ffcfff57f6
+  - fafed0ddb634
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_filter_otus_from_otu_table
   owner: iuc
   revisions:
   - 9db0d2cf4451
+  - f3e2754af30c
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_jackknifed_beta_diversity
   owner: iuc
   revisions:
+  - 0bcddb50c601
   - 9d06d3380f1d
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -108,29 +125,34 @@ tools:
   owner: iuc
   revisions:
   - 13ad599d3fe3
+  - b8725d126036
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_pick_otus
   owner: iuc
   revisions:
   - 241c55a65e1f
+  - ee7d2e0e1b6e
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_compare_categories
   owner: iuc
   revisions:
   - 951cc7b6fca6
+  - d4787c20a056
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_plot_taxa_summary
   owner: iuc
   revisions:
+  - 88d64e8cf36f
   - ab12aca3ede9
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_upgma_cluster
   owner: iuc
   revisions:
+  - 17737fac5821
   - aae131716d22
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -138,29 +160,34 @@ tools:
   owner: iuc
   revisions:
   - 03469c9daff1
+  - 71ab6570b7e6
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_filter_alignment
   owner: iuc
   revisions:
+  - c5d0dc1f1768
   - ca44cfeacbe9
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_assign_taxonomy
   owner: iuc
   revisions:
+  - 5ca55a384254
   - 7cebb6ea8c23
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_make_phylogeny
   owner: iuc
   revisions:
+  - 3f791f1f7814
   - f66e778d7e6d
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_beta_diversity
   owner: iuc
   revisions:
+  - 267c9ab32e5d
   - b38301bc5335
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -168,17 +195,20 @@ tools:
   owner: iuc
   revisions:
   - 2aca5aae5d10
+  - ff6fda4654c3
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_filter_samples_from_otu_table
   owner: iuc
   revisions:
+  - 68c6ca179832
   - f9720c5ea41a
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_summarize_taxa_through_plots
   owner: iuc
   revisions:
+  - 687b1a5ce9dd
   - 834ef917138f
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
@@ -186,17 +216,20 @@ tools:
   owner: iuc
   revisions:
   - 256fc747d1d8
+  - dfc2a865fe1e
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_beta_diversity_through_plots
   owner: iuc
   revisions:
   - 70c4237c3a00
+  - cc48e68ae2e3
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime
 - name: qiime_validate_mapping_file
   owner: iuc
   revisions:
+  - 502a9a296b0f
   - d1701fcfd7e5
   tool_panel_section_id: qiime
   tool_panel_section_label: Qiime

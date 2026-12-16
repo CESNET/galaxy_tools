@@ -80,6 +80,7 @@ tools:
   - 8061668d0868
   - 8a19efbd2178
   - b31219f26a8f
+  - d6f7793dc789
   tool_panel_section_id: text_manipulation
   tool_panel_section_label: Text Manipulation
 - name: merge_cols
@@ -201,6 +202,7 @@ tools:
   revisions:
   - 2040e4c2750a
   - 6428adb323eb
+  - 9aa1bc43a839
   tool_panel_section_id: text_manipulation
   tool_panel_section_label: Text Manipulation
 - name: column_order_header_sort
@@ -297,6 +299,7 @@ tools:
   - 6b057f78526e
   - a3c79d2b1041
   - aedf555ab7d5
+  - d0187823667b
   - e74df764bfd9
   - f5f86d7506d5
   tool_panel_section_id: text_manipulation

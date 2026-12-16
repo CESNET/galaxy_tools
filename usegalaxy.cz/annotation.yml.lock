@@ -38,6 +38,7 @@ tools:
   - 2babe6d5c561
   - 4443b4dda2e9
   - 4e70d88adf2f
+  - 6a35c8abd895
   - 94170eee0ad8
   - bb935709506a
   - c5a90fa4b8dd
@@ -716,12 +717,14 @@ tools:
 - name: spotyping
   owner: iuc
   revisions:
+  - 8e24b5528005
   - efa2be6db310
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: homer_scanmotifgenomewide
   owner: iuc
   revisions:
+  - ca12fb9aff94
   - db456c398880
   - f15794662a69
   tool_panel_section_id: annotation
@@ -730,6 +733,7 @@ tools:
   owner: iuc
   revisions:
   - 35dc2f57d755
+  - 6678ce2c961f
   - dcd291aeb8a9
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -737,6 +741,7 @@ tools:
   owner: iuc
   revisions:
   - 081139509124
+  - 72e46ed89885
   - a8f207b43f64
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -744,6 +749,7 @@ tools:
   owner: iuc
   revisions:
   - 396cf2c12173
+  - d1c6119264e2
   - df55927535ed
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
@@ -898,6 +904,7 @@ tools:
   owner: iuc
   revisions:
   - 453ebddf5bb2
+  - a16bd79da5e1
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: braker3

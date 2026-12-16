@@ -89,6 +89,7 @@ tools:
 - name: delly_filter
   owner: iuc
   revisions:
+  - 4b72dcb60779
   - 74f9f312c713
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -96,11 +97,13 @@ tools:
   owner: iuc
   revisions:
   - 6c44bbc0eaa5
+  - c10ae05b5109
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: delly_call
   owner: iuc
   revisions:
+  - 99d9e4669fb0
   - c34eab9d5134
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -108,6 +111,7 @@ tools:
   owner: iuc
   revisions:
   - 97f649646cc1
+  - a3bb3437335a
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: bcftools_consensus
@@ -115,6 +119,7 @@ tools:
   revisions:
   - 147de996e34f
   - 1df5daae11ed
+  - 2cc04d072f9a
   - 5490a1c40d58
   - 8aa352093d73
   - 9a260f6fab93
@@ -124,12 +129,14 @@ tools:
 - name: delly_classify
   owner: iuc
   revisions:
+  - 1d03d37b47b1
   - df4300f300e4
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: delly_cnv
   owner: iuc
   revisions:
+  - 723972c193a0
   - 8ad49c4272ea
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -161,6 +168,7 @@ tools:
 - name: snpfreqplot
   owner: iuc
   revisions:
+  - 0da107d4a52b
   - 3d0adeee3f2b
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -219,6 +227,7 @@ tools:
   revisions:
   - 16d22eee0fe3
   - 2c0ac05fe240
+  - 995decb0f385
   - 9c48485bf664
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -275,6 +284,7 @@ tools:
   - 3d0090b86c7a
   - 65595c20844e
   - c3c930926708
+  - fe45c716f830
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: snpeff_sars_cov_2
@@ -365,6 +375,7 @@ tools:
 - name: bcftools_merge
   owner: iuc
   revisions:
+  - 0e4612d64817
   - 52f6b7ac3739
   - 5b006286a458
   - 8a617658cabe
@@ -535,6 +546,7 @@ tools:
   - 07396b423218
   - 5e9fb41c56a4
   - 6ee0065a5eef
+  - 899bd339a365
   - 89be90465e11
   - c277260d3fab
   - f0d44631365f
@@ -549,6 +561,7 @@ tools:
   - 5226c31ac6d3
   - 56f9ad455424
   - 5fa262ce95dd
+  - 94655b9dad5a
   - ebb2e12a6de1
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -556,6 +569,7 @@ tools:
   owner: iuc
   revisions:
   - 13fe5ac0fe2e
+  - 417c6219863f
   - 52e80e381c79
   - 633588f5cf1b
   - 9f69e7d58d03
@@ -570,6 +584,7 @@ tools:
   - 399b40b2bcab
   - 3c6952a2b0e4
   - 4517996e7c99
+  - 7fd90262650a
   - b03c0b3e67a6
   - f3b9269e6e70
   tool_panel_section_id: variant_calling
@@ -583,6 +598,7 @@ tools:
   - 54def72f84b2
   - 7d9166ecd10f
   - 845a7025ba81
+  - cb059668d5a3
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: bcftools_cnv
@@ -592,6 +608,7 @@ tools:
   - 55b81de8596e
   - 61dfbc82ffc8
   - 6d35a3780bfd
+  - 99d5ae58b50b
   - ccb83bf54de0
   - f1cf96bb95c6
   tool_panel_section_id: variant_calling
@@ -828,6 +845,7 @@ tools:
 - name: bcftools_plugin_split_vep
   owner: iuc
   revisions:
+  - 18b76342c57f
   - 19bc0b6f6bc8
   - 527c286bda7e
   - 57b85482198e
@@ -857,6 +875,7 @@ tools:
   - 2776f8e0a1d3
   - 43f0efd586c4
   - 61b171ed53b5
+  - 6744dc94cf1f
   - cd06642e9c20
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -868,6 +887,7 @@ tools:
   - 1a2ef636f48e
   - 2a7d7ee53975
   - 45076ee0438a
+  - 67a3f5d12855
   - abc3ced31cd1
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -876,6 +896,7 @@ tools:
   revisions:
   - 591cc8518033
   - 7aea930ab6cc
+  - 7c06486b49c3
   - 89a5368babd2
   - a2f8dc22d7c0
   - d87658262215
@@ -889,6 +910,7 @@ tools:
   - 6b8dc8b2e22f
   - acfd6984d130
   - bdc67eeb0bc9
+  - d9c6429c4e54
   - f44f646aa172
   - fa65af07ce7d
   tool_panel_section_id: variant_calling
@@ -897,6 +919,7 @@ tools:
   owner: iuc
   revisions:
   - 2331ddcbd5aa
+  - 5648e20da6aa
   - 8057cf55fa41
   - a0b1c0bdfa5a
   - aa3b39d2a7f6
@@ -907,6 +930,7 @@ tools:
 - name: bcftools_query
   owner: iuc
   revisions:
+  - 19a80871406f
   - 1dc6f1ac7f32
   - 31a1b89eab9b
   - 623fa53e4208
@@ -920,6 +944,7 @@ tools:
   revisions:
   - 39bca000353d
   - 3d21f507fc5d
+  - 600cd370f073
   - 60e73d60fe1a
   - 63aabc920911
   - 6de9e8a3619b
@@ -934,6 +959,7 @@ tools:
   - 68d04cd5d35a
   - 7b4454382d39
   - b303ce48d7d3
+  - bde1bb470feb
   - d1ffe13f696e
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -945,6 +971,7 @@ tools:
   - 3502f0e1f0e4
   - 46fcafba49ec
   - 656a916779fe
+  - 81a72593ca26
   - e6074f40d2b3
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -956,6 +983,7 @@ tools:
   - 4bbdf586aeff
   - 68736d355615
   - 6b6eaa54a4ff
+  - 8455c03cce2b
   - cfd81f17580b
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
@@ -966,6 +994,7 @@ tools:
   - 407be6744cd4
   - 506cb7ed2a11
   - 685f181d5378
+  - 84c4553b9e7d
   - a20d6492132d
   - cacc9970727a
   tool_panel_section_id: variant_calling
@@ -978,6 +1007,7 @@ tools:
   - 3f62d4939d54
   - 403553ae19f6
   - 56b2ff2b3eb0
+  - 747a2a4788de
   - af15465b9923
   - b79aae13e613
   tool_panel_section_id: variant_calling
@@ -1062,6 +1092,7 @@ tools:
   revisions:
   - 262bba5b90ef
   - 394dbf428c7b
+  - 3a94ee25cb6c
   - a730269af659
   - b50ea3467c57
   - d4fb37427a61
