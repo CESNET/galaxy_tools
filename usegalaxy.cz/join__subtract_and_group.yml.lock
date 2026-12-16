@@ -16,6 +16,7 @@ tools:
 - name: collection_column_join
   owner: iuc
   revisions:
+  - 17a12488df9f
   - 3ddd99c7efee
   - 4b00d89e8690
   tool_panel_section_id: join__subtract_and_group
