@@ -67,6 +67,7 @@ tools:
   revisions:
   - 543cbeef3949
   - a2899db6bd6e
+  - c398c6b9381f
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: poretools_squiggle
@@ -122,6 +123,7 @@ tools:
 - name: medaka_consensus_pipeline
   owner: iuc
   revisions:
+  - 2d54f4700496
   - 79e9a869f40e
   - d9b6a4615626
   - fc8804320156
@@ -229,6 +231,7 @@ tools:
   - 53d3fd8fca8d
   - 643e0ff70be5
   - cb8dfd28c16f
+  - e8d170cf2a46
   tool_panel_section_id: nanopore
   tool_panel_section_label: Nanopore
 - name: pycoqc

@@ -498,11 +498,13 @@ tools:
   - 271965b55437
   - 5226c31ac6d3
   - 5fa262ce95dd
+  - 94655b9dad5a
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling
 - name: bcftools_consensus
   owner: iuc
   revisions:
+  - 2cc04d072f9a
   - 8aa352093d73
   - 9a260f6fab93
   - b75e49f360de
