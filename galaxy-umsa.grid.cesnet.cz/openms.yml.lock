@@ -14,6 +14,7 @@ tools:
   - 2735db4dd8d9
   - 748dfbdf2201
   - 8305661da921
+  - 9fb41961cad6
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_featurelinkerunlabeled
@@ -52,6 +53,7 @@ tools:
   - 2a93a25f0599
   - 4cca31e1621d
   - 8b6336c903ef
+  - e396ecee2c3d
   tool_panel_section_id: openms
   tool_panel_section_label: OpenMS
 - name: openms_peakpickerwavelet
