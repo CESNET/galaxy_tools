@@ -115,6 +115,7 @@ tools:
   revisions:
   - 147de996e34f
   - 1df5daae11ed
+  - 2cc04d072f9a
   - 5490a1c40d58
   - 8aa352093d73
   - 9a260f6fab93
@@ -549,6 +550,7 @@ tools:
   - 5226c31ac6d3
   - 56f9ad455424
   - 5fa262ce95dd
+  - 94655b9dad5a
   - ebb2e12a6de1
   tool_panel_section_id: variant_calling
   tool_panel_section_label: Variant Calling

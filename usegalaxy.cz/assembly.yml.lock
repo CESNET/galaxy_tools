@@ -294,6 +294,7 @@ tools:
   - cd256484eb1a
   - e27815e82dd4
   - e3c10e66ef8f
+  - e8d170cf2a46
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: quast
