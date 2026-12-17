@@ -48,6 +48,7 @@ tools:
   owner: iuc
   revisions:
   - 81c5dd1c777f
+  - a5e0a1f5c6e4
   - e9d12c223a80
   - f00f2c835ac2
   tool_panel_section_id: metagenomic_analysis
@@ -58,12 +59,14 @@ tools:
   - 094ad9c068af
   - 71ea608ddfa3
   - aabf8cfb8fef
+  - b165ba436bc8
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: humann_join_tables
   owner: iuc
   revisions:
   - 6bf703133209
+  - 6d4ea607a39c
   - cb7de6e163ca
   - f01ca38fb6c5
   tool_panel_section_id: metagenomic_analysis
@@ -80,6 +83,7 @@ tools:
   revisions:
   - 1a6cdf55390f
   - 1f688befbcdf
+  - 357e8878b7cd
   - 558456ba633f
   - 56ff60ec416d
   - 6dee4abadccb
@@ -92,6 +96,7 @@ tools:
   revisions:
   - 1fa07868c0f3
   - 6efa06ffbac8
+  - 7448617f2f0f
   - b4c750fe0fe3
   - cd3703117381
   - d3f229458710
@@ -104,6 +109,7 @@ tools:
   revisions:
   - 0ae93aa4f8fe
   - 1faea6e8c92b
+  - 2a780211e10e
   - 76b57044069d
   - 8165eab19456
   - 81ada02ffe46
@@ -118,6 +124,7 @@ tools:
   owner: iuc
   revisions:
   - 0a3caad1554a
+  - 2168984584b5
   - 2c6f204ae1b9
   - 30d4702cdba6
   - 54aa421c2911
@@ -574,6 +581,7 @@ tools:
   owner: iuc
   revisions:
   - 56236acaad45
+  - 8ab9fd43e4c6
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: bio_hansel
@@ -615,6 +623,7 @@ tools:
   - 4929d69f5f0e
   - 80254e412cde
   - 924810daab61
+  - ba113a83ab43
   - c3e2a0805600
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -634,6 +643,7 @@ tools:
 - name: kraken_taxonomy_report
   owner: iuc
   revisions:
+  - 46c598786f28
   - b11b3ac48bb9
   - bfae8da6082c
   tool_panel_section_id: metagenomic_analysis
@@ -646,6 +656,7 @@ tools:
   - 43e2eb60dd0b
   - 79a829f201fe
   - 892a0629e2ed
+  - 9e661ed1560f
   - c863d67ab77e
   - f93a61ef06cf
   tool_panel_section_id: metagenomic_analysis
@@ -657,6 +668,7 @@ tools:
   - a00df747f03c
   - a6fd47ecbff8
   - c2803012bbb3
+  - e0278f2f6612
   - f131572be91e
   - fc6c328c292f
   tool_panel_section_id: metagenomic_analysis
@@ -667,6 +679,7 @@ tools:
   - 3f16956afb8a
   - 523ae8314ef5
   - 5fea25ee6275
+  - ed7f689e207b
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: humann_reduce_table
@@ -675,12 +688,14 @@ tools:
   - 324c12894d59
   - 60749924ad62
   - 6552df6efe6b
+  - c6677101248e
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: humann_regroup_table
   owner: iuc
   revisions:
   - 8237a0f225db
+  - 967ee92fe467
   - c409a495841f
   - e88b731dad59
   tool_panel_section_id: metagenomic_analysis
@@ -691,6 +706,7 @@ tools:
   - 2bdd84912a2b
   - 4137b492233e
   - a293a742194f
+  - c3ff995d7955
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: humann_rna_dna_norm
@@ -703,6 +719,7 @@ tools:
 - name: humann_split_stratified_table
   owner: iuc
   revisions:
+  - 31232a771bcd
   - 97f7bb0851e7
   - a92c06a3afa7
   - e2c71b852aba
@@ -730,6 +747,7 @@ tools:
   revisions:
   - 2d35528d2141
   - 4033827c76b8
+  - 4e32fa42da5e
   - 4e5e73d03f0d
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -1179,6 +1197,7 @@ tools:
   - 68d2cd0be567
   - a490494875c7
   - a6f004bc73bf
+  - c34c60fc8364
   - fd17362def4f
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -1187,6 +1206,7 @@ tools:
   revisions:
   - 05e819a6ad33
   - 6b517dc161e4
+  - 764a077e97c9
   - 7b382efabb98
   - 99ff9221182c
   - afee33334a63
@@ -1205,6 +1225,7 @@ tools:
   - 2344bc30a326
   - 3215ab8a94de
   - 43df7a4c33a2
+  - 747593e083eb
   - 8b77643cf479
   - 8cff6eaec767
   tool_panel_section_id: metagenomic_analysis
@@ -1216,6 +1237,7 @@ tools:
   - 07bf5268724f
   - 0ae1a2636de5
   - 40ffba87bbcf
+  - 5005f0ab1591
   - 517069eeb0d5
   - 86a178be0780
   - 8ba0c2edf3f3
@@ -1231,6 +1253,7 @@ tools:
   - 552cfc6ed475
   - 8317c7dc6407
   - 8428eb03a349
+  - 8b054494336b
   - b5a4fe78028c
   - dbf5571a8140
   tool_panel_section_id: metagenomic_analysis
@@ -1241,6 +1264,7 @@ tools:
   - 298542e0e136
   - 2c7ed948eeed
   - a72b974c98a2
+  - b36a0b32caa4
   - c72b50829c03
   - dcc81bfe5f6a
   - df699bc58313

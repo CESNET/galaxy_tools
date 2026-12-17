@@ -19,6 +19,7 @@ tools:
 - name: gecko
   owner: iuc
   revisions:
+  - 169af69e8e5e
   - 1de657a3198d
   - 5efbd15675ca
   tool_panel_section_id: multiple_alignments

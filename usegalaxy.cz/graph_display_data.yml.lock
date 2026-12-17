@@ -5,6 +5,7 @@ tools:
 - name: plotly_regression_performance_plots
   owner: bgruening
   revisions:
+  - 24ae09c7446d
   - 389227fa1864
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -13,6 +14,7 @@ tools:
   revisions:
   - 62e3a4e8c54c
   - 85da91bbdbfb
+  - 98b6fe0cf88d
   - f234e2e59d76
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -128,6 +130,7 @@ tools:
   owner: iuc
   revisions:
   - 4e0e492c941c
+  - 855c9a83bfb4
   - 86ec2f06de3c
   - ddddce450736
   tool_panel_section_id: graph_display_data
@@ -201,6 +204,7 @@ tools:
   owner: bgruening
   revisions:
   - 7b21a9b5922f
+  - 8bfbe260751f
   - 9958188c6195
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
@@ -280,6 +284,7 @@ tools:
   - cfc412b91a57
   - da25e82a51a8
   - ff02cf8f66f0
+  - ff04a9ac5b46
   tool_panel_section_id: graph_display_data
   tool_panel_section_label: Graph/Display Data
 - name: pathifier

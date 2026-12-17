@@ -70,6 +70,7 @@ tools:
   owner: iuc
   revisions:
   - 387d3633cade
+  - 46ea3b22a4c1
   - 8e27ee06aea4
   - 9b67a50799e9
   - 9efd3645d0c4
@@ -313,6 +314,7 @@ tools:
 - name: openms_openswathworkflow
   owner: galaxyp
   revisions:
+  - 1ef3da87eea5
   - 2aebe58de46e
   - 4a7b96835140
   - 9c4d0096a33a
@@ -326,6 +328,7 @@ tools:
   - 4cca31e1621d
   - 8b6336c903ef
   - 9b7977080f6d
+  - e396ecee2c3d
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: openms_compnovocid
@@ -479,6 +482,7 @@ tools:
   revisions:
   - 047020d9012f
   - 28828e8d9045
+  - 2e1951e63cce
   - 63fea23042c4
   - c68cd6e1d3dc
   tool_panel_section_id: proteomics
@@ -506,6 +510,7 @@ tools:
 - name: dialignr
   owner: galaxyp
   revisions:
+  - 5efa37a64fc1
   - fbbbf8c145fc
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -1117,6 +1122,7 @@ tools:
   owner: galaxyp
   revisions:
   - 3fb82584edfd
+  - 5c901e09d346
   - 5e9c35b8d194
   - 7d0eb300f360
   tool_panel_section_id: proteomics
@@ -1288,6 +1294,7 @@ tools:
   - 1b03536aa3c9
   - 9020199dba0a
   - b5de4c3efbdd
+  - ce1a1a78dcf7
   - edecdee7bcab
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -1659,6 +1666,7 @@ tools:
   - 2735db4dd8d9
   - 748dfbdf2201
   - 8305661da921
+  - 9fb41961cad6
   - ee860980edc6
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
@@ -1711,6 +1719,7 @@ tools:
   revisions:
   - 16888c5c9ed5
   - 5532c0e5d4a6
+  - 567407f32bc3
   - 6140163233a5
   - 85c411546123
   - 8a701e0754a1
@@ -1720,6 +1729,7 @@ tools:
 - name: proteinortho_grab_proteins
   owner: iuc
   revisions:
+  - 0a42faf75970
   - 1187ff061d62
   - 36dffb2bc194
   - a5f63a373c22
