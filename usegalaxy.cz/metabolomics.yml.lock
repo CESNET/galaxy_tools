@@ -179,6 +179,7 @@ tools:
   owner: lecorguille
   revisions:
   - 46f13a609b3e
+  - 95c38bdc5dcb
   - cd9dfe647c4a
   - e13c7bc91c63
   - f39cd33a73a6
@@ -382,12 +383,14 @@ tools:
   - 68e2d63bece0
   - 6e837e9352a2
   - 7f0726ad3eca
+  - db5157649968
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_summary
   owner: lecorguille
   revisions:
   - 018a9771de28
+  - 0fdc86c33ad2
   - 1ae878634ab3
   - 773aea6651d2
   - 93874049fd5e
@@ -411,6 +414,7 @@ tools:
   - 3bc94c3abb28
   - 3eef3a08dc31
   - 564d6ab0cf18
+  - 67347fd99805
   - a8d866a71ba1
   - de0d85537ee3
   tool_panel_section_id: metabolomics
@@ -424,6 +428,7 @@ tools:
   - aa252eec9229
   - aab4629eae48
   - ba20f926a460
+  - d61922fea2c7
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: xcms_merge
@@ -432,6 +437,7 @@ tools:
   - 090cf284d9ff
   - 20f8fc2ed3c4
   - 5bd125a3f3b0
+  - 6ba2de9e23e4
   - 8372531e6c92
   - a301f001835c
   - ae28a753a6f8
@@ -443,6 +449,7 @@ tools:
   - 024974037c4e
   - 1676f41f5201
   - 271c9d5f0d10
+  - 862486c05c22
   - 9291271ec4d9
   - d26d886f48a3
   tool_panel_section_id: metabolomics
@@ -456,6 +463,7 @@ tools:
   - 734dfb2af03a
   - 8f9ddc80b992
   - b02d1992a43a
+  - c316e0f49506
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
 - name: msnbase_readmsdata
@@ -463,6 +471,7 @@ tools:
   revisions:
   - 11ab2081bd4a
   - 35b6fe4d481c
+  - 46de14e87afb
   - 788a4bac4a11
   - 7a5044dc5312
   - 86a20118e743
@@ -493,6 +502,7 @@ tools:
 - name: generic_filter
   owner: melpetera
   revisions:
+  - 075649acfb31
   - 12cf1eed21f4
   - b1fa45bd2b44
   - cfd7c4aa5c26
@@ -568,6 +578,7 @@ tools:
   owner: marie-tremblay-metatoul
   revisions:
   - 1df0b8efe9fc
+  - 4ab2a4870fa3
   - 4d5c06b46c2f
   tool_panel_section_id: metabolomics
   tool_panel_section_label: Metabolomics
@@ -581,6 +592,7 @@ tools:
 - name: xcms_refine
   owner: workflow4metabolomics
   revisions:
+  - 47c7fdf2f647
   - 674ee5645f3a
   - 6c2798bce3eb
   - e3bcb4877939
@@ -597,6 +609,7 @@ tools:
 - name: xcms_group
   owner: lecorguille
   revisions:
+  - 001362448184
   - 3820e3f3b1cb
   - 4c8507667cd6
   - 9058994d714f

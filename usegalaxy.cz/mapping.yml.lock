@@ -67,6 +67,7 @@ tools:
   - 5ef7ec16b04f
   - 79b885ce78d7
   - 7f694df20f73
+  - 900daea58ee9
   - a00cceb45700
   - a2f232ff85ed
   - b830e245c413
@@ -84,6 +85,7 @@ tools:
   - 980d2a2e1180
   - d8d32326fbfb
   - de21b616f03a
+  - e0e98d4a08cb
   tool_panel_section_id: mapping
   tool_panel_section_label: Mapping
 - name: bismark

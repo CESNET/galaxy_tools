@@ -241,6 +241,7 @@ tools:
   - 98242353faa4
   - 9942ffb676fe
   - ab208c87d973
+  - d714c3bb3642
   - de387b2b2803
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -392,6 +393,7 @@ tools:
 - name: disco
   owner: iuc
   revisions:
+  - d8a24ac0c3e4
   - dfefaf2bab95
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
@@ -514,6 +516,7 @@ tools:
 - name: tgsgapcloser
   owner: bgruening
   revisions:
+  - 61227ee41a63
   - 86fa46d3ce2e
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly

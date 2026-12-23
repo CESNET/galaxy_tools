@@ -1694,6 +1694,7 @@ tools:
 - name: sylph_profile
   owner: bgruening
   revisions:
+  - 11fb4dee7278
   - 6c1ac7640090
   - 6d7b96dcbdab
   tool_panel_section_id: metagenomic_analysis

@@ -39,6 +39,7 @@ tools:
   owner: iuc
   revisions:
   - 640d3af5d833
+  - 7e05cbb74bed
   - 86e2413cf3f8
   - d8362a868940
   tool_panel_section_id: peak_calling
