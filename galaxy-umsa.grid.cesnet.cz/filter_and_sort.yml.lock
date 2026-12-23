@@ -11,6 +11,7 @@ tools:
 - name: generic_filter
   owner: melpetera
   revisions:
+  - 075649acfb31
   - cfd7c4aa5c26
   tool_panel_section_id: filter_and_sort
   tool_panel_section_label: Filter and Sort
