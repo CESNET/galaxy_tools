@@ -7,6 +7,7 @@ tools:
   revisions:
   - 23623a7c6625
   - 60db8070a5c3
+  - 7b3e08c31e58
   - a0e07a0bc047
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox

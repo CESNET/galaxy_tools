@@ -6,6 +6,7 @@ tools:
   owner: recetox
   revisions:
   - 0a9f3bcf620b
+  - 9d0582c00c65
   - a48a1c23257c
   - e7eff0c9baa3
   tool_panel_section_id: recetox
@@ -17,6 +18,7 @@ tools:
   - 23623a7c6625
   - 567327a97ad2
   - 60db8070a5c3
+  - 7b3e08c31e58
   - a0e07a0bc047
   tool_panel_section_id: recetox
   tool_panel_section_label: RECETOX
@@ -245,6 +247,7 @@ tools:
   owner: recetox
   revisions:
   - '520706977927'
+  - 83ce7a249b71
   - ae470bab8013
   tool_panel_section_id: recetox
   tool_panel_section_label: RECETOX

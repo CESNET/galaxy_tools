@@ -113,6 +113,7 @@ tools:
 - name: heatmap
   owner: ethevenot
   revisions:
+  - 4d29b51a7b8a
   - a17fd6d6ef90
   - b1667c118127
   tool_panel_section_id: visualization
@@ -120,6 +121,7 @@ tools:
 - name: xcms_plot_eic
   owner: workflow4metabolomics
   revisions:
+  - 06669335b325
   - 51015f22fcb7
   - cbedca3ba6e1
   tool_panel_section_id: visualization
