@@ -510,6 +510,7 @@ tools:
   owner: imgteam
   revisions:
   - 70316d792fc9
+  - 890fa2e84b26
   - 99e0ef91ea5e
   - a0fcfa70972e
   - b1c2c210813c
@@ -600,6 +601,7 @@ tools:
   revisions:
   - 7876ee93bcaf
   - 9d47aabda459
+  - ac6b6537676c
   - e576b73a2e2f
   - ea6dae3f10a2
   tool_panel_section_id: imaging

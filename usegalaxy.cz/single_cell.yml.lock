@@ -137,6 +137,7 @@ tools:
   - 8abe1b403a5c
   - 8cb783c81905
   - 92a189c299d4
+  - a35ebdeda226
   - b409c2486353
   - fdb54cb7b2d4
   tool_panel_section_id: single_cell
@@ -144,6 +145,7 @@ tools:
 - name: scanpy_inspect
   owner: iuc
   revisions:
+  - 1d105764045b
   - 27c054e8d949
   - 3b5ef3b00cdd
   - 4d68f9b44905
@@ -158,6 +160,7 @@ tools:
   owner: iuc
   revisions:
   - 2b6498d4c8c6
+  - 43b0a4171145
   - 4766556db52c
   - 48b7224d2067
   - 4bda4412b8c2
@@ -176,6 +179,7 @@ tools:
   - 3560333de511
   - 5a5468c0d26f
   - 62acdd96d4a0
+  - 6521c3fcd57c
   - 6e2994f0005e
   - 7f478b3258ec
   - aa0c474463c2
@@ -190,6 +194,7 @@ tools:
   - 458d4ab0f894
   - 80fe16f87825
   - 9fb627495ec2
+  - bcb7d5f1ed60
   - be0d45c46e97
   - bf2017df9837
   - c5541bfb8feb
@@ -209,6 +214,7 @@ tools:
   revisions:
   - 38db3fef7aad
   - 49ce1315722c
+  - 5062f1f80b16
   - 635795e8e2d4
   - 795751257d82
   - 8983e7a04ba7
