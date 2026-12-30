@@ -1095,6 +1095,7 @@ tools:
   - 3a94ee25cb6c
   - a730269af659
   - b50ea3467c57
+  - bb509912ae6c
   - d4fb37427a61
   - f319f4089d5e
   tool_panel_section_id: variant_calling
